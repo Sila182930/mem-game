@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="bubbles">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a class="nav-logo" href="#">
+      <div class="nav-logo-icon">🌊</div>
+      OceanPlay
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">Game</a></li>
+      <li><a href="#">Score</a></li>
+      <li><a href="register.html" class="active">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+    <div class="nav-hamburger" onclick="toggleMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="nav-mobile-menu" id="mobileMenu">
+    <a href="#">Game</a>
+    <a href="#">Score</a>
+    <a href="register.html" class="active">Register</a>
+    <a href="login.html">Login</a>
+  </div>
+
+  <!-- MAIN -->
+  <main>
+    <div class="auth-container">
+      <div class="form-card">
+        <div class="form-title">Create Account</div>
+        <div class="form-subtitle">Join the ocean adventure today</div>
+        <div class="field">
+          <label>Username</label>
+          <input type="text" placeholder="your_username" />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" placeholder="••••••••" />
+        </div>
+        <div class="field">
+          <label>Confirm Password</label>
+          <input type="password" placeholder="••••••••" />
+        </div>
+        <button class="btn-submit">Create Account</button>
+        <div class="form-footer-link">
+          Already have an account? <a href="login.html">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Contact</a>
+      <a href="#">Support</a>
+    </div>
+    <div class="footer-version">v1.0.0</div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    document.addEventListener('click', function(e) {
+      const menu = document.getElementById('mobileMenu');
+      const hamburger = document.getElementById('hamburger');
+      if (!menu.contains(e.target) && !hamburger.contains(e.target)) {
+        menu.classList.remove('open');
+      }
+    });
+  </script>
+</body>
+</html>
